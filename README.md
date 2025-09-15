@@ -77,3 +77,51 @@ Privacy information can be found at https://privacy.microsoft.com/en-us/
 
 Microsoft and any contributors reserve all other rights, whether under their respective copyrights, patents,
 or trademarks, whether by implication, estoppel or otherwise.
+
+# Getting Started
+
+## Prerequisites
+
+- Python 3.10
+- [pip](https://pip.pypa.io/en/stable/installation/)
+- (Recommended) [VS Code](https://code.visualstudio.com/) with the Python extension
+
+## Installation
+
+1. Clone the repository:
+    ```sh
+    git clone https://github.com/MicrosoftDocs/mslearn-advanced-copilot.git
+    cd mslearn-advanced-copilot
+    ```
+
+2. Install dependencies:
+    ```sh
+    pip install -r requirements.txt
+    ```
+
+## Running the API
+
+Start the FastAPI server:
+```sh
+uvicorn main:app --reload
+```
+The API will be available at [http://localhost:8000](http://localhost:8000).  
+Visit [http://localhost:8000/docs](http://localhost:8000/docs) for interactive API documentation.
+
+## Running Tests
+
+Run all tests using pytest:
+```sh
+pytest
+```
+
+## Project Structure
+
+- `main.py`: FastAPI application
+- `weather.json`: Weather data
+- `test_main.py`: Unit tests
+- `requirements.txt`: Python dependencies
+
+---
+
+For more details, see the inline documentation and comments in each file.
